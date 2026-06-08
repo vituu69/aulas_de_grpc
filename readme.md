@@ -13,7 +13,6 @@
 • Oferece uma maneira eficiente e flexivel de definir e trocar dados entre serviços.
 • Arquivos proto são usados para definir a estrutura dos dados e as interfaces de serviços.
 
-======================================================================================================
 
 ## CONFIGURANDO AMBIENTE GO
 
