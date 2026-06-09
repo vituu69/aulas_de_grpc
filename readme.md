@@ -26,7 +26,6 @@ export PATH="$PATH:$(go env GOAPATH)/bin"
 ## comando para gerar o codigo proto 
 
 ```go
-cd unary-grpc/pb
-
-protoc --go_out=. --go-grpc_out=. user.proto
+protoc --go_out=. --go-grpc_out=. arquivo.proto
 ```
+
